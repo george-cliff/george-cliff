@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T11:19:48.671Z",
+  "generatedAt": "2026-12-06T11:09:25.901Z",
   "source": {
     "repository": "egorthinks/git-bonsai",
     "ref": "main",
@@ -10,7 +10,7 @@
   "metrics": {
     "username": "george-cliff",
     "createdAt": "2023-03-24T18:23:17Z",
-    "fetchedAt": "2026-12-05",
+    "fetchedAt": "2026-12-06",
     "totalContributions": 76,
     "topLanguages": [
       {
@@ -67,8 +67,8 @@
       0,
       0,
       0,
-      3,
-      2,
+      4,
+      0,
       0,
       0,
       0,
@@ -112,8 +112,8 @@
     "species": "maple",
     "lean": -0.19783796501345935,
     "iterations": 4,
-    "trunkLen": 35.67231034012984,
-    "baseRadius": 5.4751791511625765,
+    "trunkLen": 35.67915496709767,
+    "baseRadius": 5.476137398938072,
     "branchChance": 0.40643997960449396,
     "foliage": 0.6081150161280338,
     "palettes": [
@@ -163,8 +163,8 @@
       0,
       0,
       0,
-      3,
-      2,
+      4,
+      0,
       0,
       0,
       0,
@@ -195,6 +195,6 @@
       0,
       0
     ],
-    "ageYears": 3.6994766078535757
+    "ageYears": 3.7022144586407078
   }
 }
